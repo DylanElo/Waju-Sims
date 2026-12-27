@@ -1,0 +1,22 @@
+; Engine configuration file.
+; Standalone geometric P2 Forsaken D3 practice drill (offline, zero game assets).
+
+config_version=5
+
+[application]
+
+config/name="DMU P2 Forsaken Drill (Yan / Pilen)"
+config/version="0.1.0-stage2"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=760
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
